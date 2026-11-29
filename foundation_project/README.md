@@ -37,7 +37,7 @@ cd foundation_project/source
 
 python -m venv .venv
 .venv\Scripts\activate        # Windows
-# source .venv/bin/activate   # macOS / Linux
+source .venv/bin/activate   # macOS / Linux
 
 pip install -r requirements.txt
 ```
