@@ -29,9 +29,11 @@ Phiên bản đã dùng để phát triển: Python 3.14.4, OSMnx 2.2.0, Network
 
 Yêu cầu: Python 3 và Git. Chạy các lệnh sau ở thư mục gốc dự án.
 
-```
-git clone https://github.com/<tên-tài-khoản>/<tên-repo>.git
-cd <tên-repo>
+git clone --filter=blob:none --no-checkout https://github.com/danhlt04/NTU_Coursework.git
+cd NTU_Coursework
+git sparse-checkout set foundation_project
+git checkout demo
+cd foundation_project/source
 
 python -m venv .venv
 .venv\Scripts\activate        # Windows
